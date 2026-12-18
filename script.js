@@ -58,9 +58,11 @@ const SKILLS = [
 
 /* ---------- Projects ---------- */
 // cat: fullstack | backend | ai | mobile | web
+// image: put a screenshot in images/projects/ and point to it here (16:9 works best)
 const PROJECTS = [
   {
-    name: "EventSync", repo: "EventSync-", cat: "fullstack", icon: "📅", featured: true,
+    name: "EventSync", repo: "EventSync-",
+    image: "images/projects/eventsync.jpg", cat: "fullstack", icon: "📅", featured: true,
     desc: "API-first, real-time event & RSVP management platform that keeps every attendee in sync.",
     points: [
       "JWT + bcrypt auth with participant / organizer / admin roles",
@@ -71,7 +73,8 @@ const PROJECTS = [
     tags: ["React", "Node.js", "Express", "MongoDB", "Socket.IO", "Docker"],
   },
   {
-    name: "Smart Campus Operations Hub", repo: "Smart-campus", cat: "fullstack", icon: "🏫", featured: true, team: true,
+    name: "Smart Campus Operations Hub", repo: "Smart-campus",
+    image: "images/projects/smart-campus.svg", cat: "fullstack", icon: "🏫", featured: true, team: true,
     desc: "Role-based campus platform for incident tickets, resource bookings, notifications and admin analytics.",
     points: [
       "USER, ADMIN and TECHNICIAN roles with Spring Security + JWT",
@@ -81,62 +84,74 @@ const PROJECTS = [
     tags: ["Spring Boot 3", "Java 17", "MongoDB", "React 19", "Vite", "OAuth"],
   },
   {
-    name: "EduGuide — AI Learning Platform", repo: "EduGuide_latest", cat: "ai", icon: "🎓", team: true,
+    name: "EduGuide — AI Learning Platform", repo: "EduGuide_latest",
+    image: "images/projects/eduguide.svg", cat: "ai", icon: "🎓", team: true,
     desc: "Unified microservice platform combining an adaptive learning path generator, academic risk predictor, stress prediction and attendance trends.",
     tags: ["React", "FastAPI", "Flask", "ML", "MongoDB", "Docker"],
   },
   {
-    name: "Edu Monitor AI", repo: "Edu_Monitor_AI", cat: "ai", icon: "🧠",
+    name: "Edu Monitor AI", repo: "Edu_Monitor_AI",
+    image: "images/projects/edu-monitor-ai.svg", cat: "ai", icon: "🧠",
     desc: "Predicts student stress levels from academic and lifestyle factors with a trained scikit-learn model served through a Flask API.",
     tags: ["Python", "Flask", "scikit-learn", "React", "MongoDB"],
   },
   {
-    name: "PrimeRide", repo: "PrimeRide-Vehicle-Rental-With_AI-Powered_MERN_PYTHON", cat: "fullstack", icon: "🚗", team: true,
+    name: "PrimeRide", repo: "PrimeRide-Vehicle-Rental-With_AI-Powered_MERN_PYTHON",
+    image: "images/projects/primeride.svg", cat: "fullstack", icon: "🚗", team: true,
     desc: "Vehicle rental platform to book vehicles, drivers and tour packages, with admin management, reports and AI-powered features.",
     tags: ["MongoDB", "Express", "React", "Node.js", "Tailwind", "Python"],
   },
   {
-    name: "BizChat", repo: "BizChat", cat: "fullstack", icon: "💬",
+    name: "BizChat", repo: "BizChat",
+    image: "images/projects/bizchat.svg", cat: "fullstack", icon: "💬",
     desc: "Business chat application with a TypeScript Express API, access/refresh token auth and Google sign-in, plus a React + Vite web client.",
     tags: ["TypeScript", "Express", "React", "MongoDB", "JWT"],
   },
   {
-    name: "Event-Driven Microservices", repo: "microservices-kafka", cat: "backend", icon: "⚡",
+    name: "Event-Driven Microservices", repo: "microservices-kafka",
+    image: "images/projects/microservices-kafka.svg", cat: "backend", icon: "⚡",
     desc: "Order, inventory and billing services behind Spring Cloud Gateway, communicating through Kafka events in KRaft mode.",
     tags: ["Java", "Spring Cloud", "Kafka", "Docker"],
   },
   {
-    name: "Food Ordering System", repo: "Food-ordering-system_-microservices-", cat: "backend", icon: "🍔", team: true,
+    name: "Food Ordering System", repo: "Food-ordering-system_-microservices-",
+    image: "images/projects/food-ordering.svg", cat: "backend", icon: "🍔", team: true,
     desc: "Microservice food ordering system with an API gateway and user, restaurant, order and payment services.",
     tags: ["Node.js", "Express", "API Gateway", "MongoDB", "React"],
   },
   {
-    name: "DailyCare", repo: "DailyCare_Wellnesstracking-app_Kotlin", cat: "mobile", icon: "🌿",
+    name: "DailyCare", repo: "DailyCare_Wellnesstracking-app_Kotlin",
+    image: "images/projects/dailycare.svg", cat: "mobile", icon: "🌿",
     desc: "Android wellness app with a habit tracker, multi-entry mood journal and charts on a live home dashboard.",
     tags: ["Kotlin", "MVVM", "Material Design", "MPAndroidChart"],
   },
   {
-    name: "Cricket Club Management System", repo: "Cricket-Club-Managment-System-MERN", cat: "fullstack", icon: "🏏", team: true,
+    name: "Cricket Club Management System", repo: "Cricket-Club-Managment-System-MERN",
+    image: "images/projects/cricket-club.svg", cat: "fullstack", icon: "🏏", team: true,
     desc: "Manages coaching staff, practice sessions, squads, matches, player performance, equipment, news and events for a cricket club.",
     tags: ["MongoDB", "Express", "React", "Node.js"],
   },
   {
-    name: "Seela Suwa Herath Monastery Welfare", repo: "Seela-suwa-herath-Monastery-Welfare", cat: "web", icon: "🪷",
+    name: "Seela Suwa Herath Monastery Welfare", repo: "Seela-suwa-herath-Monastery-Welfare",
+    image: "images/projects/seela-suwa-herath.jpg", cat: "web", icon: "🪷",
     desc: "Welfare management system for a monastery with role dashboards, an API layer, PDF reports and email notifications.",
     tags: ["PHP", "MySQL", "JavaScript", "PHPMailer", "FPDF"],
   },
   {
-    name: "Bid App", repo: "Bid_app", cat: "fullstack", icon: "🔨",
+    name: "Bid App", repo: "Bid_app",
+    image: "images/projects/bid-app.svg", cat: "fullstack", icon: "🔨",
     desc: "A fully functional bidding web application.",
     tags: ["JavaScript", "Node.js"],
   },
   {
-    name: "MindCare", repo: "MindCare", cat: "web", icon: "🩺", team: true,
+    name: "MindCare", repo: "MindCare",
+    image: "images/projects/mindcare.svg", cat: "web", icon: "🩺", team: true,
     desc: "Online medical and customer care system — includes the modules I developed.",
     tags: ["Java", "JavaScript", "CSS"],
   },
   {
-    name: "Car Racing Game", repo: "CarGame", cat: "mobile", icon: "🏎️",
+    name: "Car Racing Game", repo: "CarGame",
+    image: "images/projects/car-game.svg", cat: "mobile", icon: "🏎️",
     desc: "Android car racing game built for my Mobile Application Development module.",
     tags: ["Kotlin", "Android"],
   },
@@ -166,19 +181,26 @@ const catLabel = Object.fromEntries(CATEGORIES);
 
 const grid = document.getElementById("projectsGrid");
 grid.innerHTML = PROJECTS.map((p) => `
-  <article class="project reveal${p.featured ? " featured" : ""}" data-cat="${p.cat}">
-    <div class="p-top">
-      <div class="p-icon">${p.icon}</div>
-      <div class="p-links">
-        ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener" aria-label="Live demo of ${p.name}">${extIcon}</a>` : ""}
-        <a href="${GH(p.repo)}" target="_blank" rel="noopener" aria-label="Source code of ${p.name} on GitHub">${ghIcon}</a>
+  <article class="project reveal${p.featured ? " featured" : ""}${p.image ? "" : " no-media"}" data-cat="${p.cat}">
+    ${p.image ? `
+    <a class="p-media" href="${p.live || GH(p.repo)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+      <img src="${p.image}" alt="" loading="lazy" decoding="async" width="1200" height="675">
+      <span class="p-icon">${p.icon}</span>
+    </a>` : ""}
+    <div class="p-body">
+      <div class="p-top">
+        ${p.image ? `<span class="p-cat">${catLabel[p.cat]}${p.featured ? " · Featured" : ""}</span>` : `<div class="p-icon">${p.icon}</div>`}
+        <div class="p-links">
+          ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener" aria-label="Live demo of ${p.name}">${extIcon}</a>` : ""}
+          <a href="${GH(p.repo)}" target="_blank" rel="noopener" aria-label="Source code of ${p.name} on GitHub">${ghIcon}</a>
+        </div>
       </div>
+      ${p.image ? "" : `<span class="p-cat">${catLabel[p.cat]}${p.featured ? " · Featured" : ""}</span>`}
+      <h3>${p.name}${p.team ? '<span class="badge-team">Team</span>' : ""}</h3>
+      <p>${p.desc}</p>
+      ${p.points ? `<ul class="p-points">${p.points.map((x) => `<li>${x}</li>`).join("")}</ul>` : ""}
+      <div class="p-tags">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
     </div>
-    <span class="p-cat">${catLabel[p.cat]}${p.featured ? " · Featured" : ""}</span>
-    <h3>${p.name}${p.team ? '<span class="badge-team">Team</span>' : ""}</h3>
-    <p>${p.desc}</p>
-    ${p.points ? `<ul class="p-points">${p.points.map((x) => `<li>${x}</li>`).join("")}</ul>` : ""}
-    <div class="p-tags">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
   </article>`).join("");
 
 /* ---------- Filters ---------- */
